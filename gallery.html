@@ -1,0 +1,70 @@
+<!doctype html><html><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Gallery — Tuyota Hub</title><link rel="icon" href="assets/favicon.png"/><link rel="stylesheet" href="css/style.css"/></head><body>
+<header class="site-header">
+  <img src="assets/logo.png?v=3" alt="Tuyota Hub Logo" class="logo">
+  <nav>
+    <a href="index.html">Gaming</a>
+    <a href="wifi.html">Wi‑Fi</a>
+    <a href="snooker.html">Snooker</a>
+    <a href="workspace.html">Workspace</a>
+    <a href="drinks.html">Drinks</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<section class="hero-wrap">
+  <img src="assets/gallery_collage.jpg" alt="Gallery" class="hero-img">
+  <div class="hero-over"></div>
+  <div class="hero-text">
+    <h1 class="hero-title">Gallery</h1>
+    <p class="hero-sub">Collage of our zones — Gaming • Wi‑Fi • Snooker • Drinks • Workspace</p>
+    <a href="contact.html" class="btn">Book Now</a>
+  </div>
+</section>
+<section class="section"><h2>Gallery</h2>
+<div class="gallery">
+  <figure><img src="assets/gallery_collage.jpg" alt="Tuyota Hub Gallery Collage"></figure>
+</div></section>
+<footer class="footer">
+  <div>
+    <h3>Visit Tuyota Hub</h3>
+    <p>Nyanya–Karu Axis, Abuja • Open 9:00–22:00</p>
+    <p>Call/WhatsApp: <a href="https://wa.me/2349163161185" target="_blank">+234 916 316 1185</a></p>
+  </div>
+  <form class="contact" id="bookingForm">
+    <label>Name<input name="name" type="text" required></label>
+    <label>Phone<input name="phone" type="tel" required></label>
+    <label>Service<select name="service"><option>Gaming</option><option>Wi‑Fi</option><option>Snooker</option><option>Workspace</option><option>Booth</option></select></label>
+    <label>Date<input name="date" type="date" required></label>
+    <label>Start Time<input name="time" type="time" required></label>
+    <label>Duration (hours)<input name="hours" type="number" min="1" max="8" value="1"></label>
+    <label>Email (optional)<input name="email" type="email"></label>
+    <label>WhatsApp (optional)<input name="whatsapp" type="tel"></label>
+    <label>Notes<input name="notes" type="text"></label>
+    <div style="display:flex; gap:8px; align-items:center"><input id="floatToggle" type="checkbox" checked><small>Floating prices ON (±15%)</small></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px">
+      <button type="button" id="paystackBtn" class="btn">Pay with Paystack</button>
+      <button type="button" id="flutterBtn" class="btn">Pay with Flutterwave</button>
+    </div>
+    <div style="margin-top:10px">
+      <button type="button" id="opayBtn" class="btn">Pay by OPay Transfer</button>
+      <button id="send" class="btn" style="margin-left:10px">Send Booking (no payment)</button>
+    </div>
+    <small id="status" style="margin-top:8px"></small>
+  </form>
+
+  <!-- OPay Modal -->
+  <div class="modal" id="opayModal" style="display:none">
+    <div class="box">
+      <h3>OPay Transfer</h3>
+      <p>Send transfer to <strong>OPay (Paycom)</strong><br/>Account: <code id="opayAcct">9163161185</code><br/>Account Name: <strong>Tuyota Hub</strong></p>
+      <p id="opayAmt"></p>
+      <div class="actions">
+        <button class="btn" id="openWA">Open WhatsApp</button>
+        <button class="btn" id="closeModal">Close</button>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="js/app.js"></script></body></html>

@@ -1,79 +1,72 @@
-<!doctype html>
-<html lang="en"><head>
+<!doctype html><html><head>
 <meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Tuyota Hub — Neon Lounge & Workspace</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css"/>  <link rel="icon" type="image/png" href="assets/favicon.png?v=5"/>
-</head>
-<body>
-<canvas id="bg"></canvas>
+<title>Gaming — Tuyota Hub</title><link rel="icon" href="assets/favicon.png"/><link rel="stylesheet" href="css/style.css"/></head><body>
 <header class="site-header">
-  <div class="brand"><img src="assets/logo.png?v=5" class="logo" alt="Tuyota Hub Logo"/><div class="wordmark"><span class="th">TH</span><span class="title">TUYOTA HUB</span></div></div>
-  <nav class="nav"><a href="#gaming">Gaming</a><a href="#wifi">Wi‑Fi</a><a href="#snooker">Snooker</a><a href="#workspace">Workspace</a><a href="#drinks">Drinks</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a><button id="theme">◎</button></nav>
+  <img src="assets/logo.png?v=3" alt="Tuyota Hub Logo" class="logo">
+  <nav>
+    <a href="index.html">Gaming</a>
+    <a href="wifi.html">Wi‑Fi</a>
+    <a href="snooker.html">Snooker</a>
+    <a href="workspace.html">Workspace</a>
+    <a href="drinks.html">Drinks</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
 </header>
-<section class="hero"><h1><span>Play.</span> <span>Create.</span> <span>Connect.</span></h1><p class="tag">Neon lounge • eSports • Snooker • Coworking • Fast Wi‑Fi</p><div class="cta-group"><a class="btn glow" href="#gaming">View Prices</a><a class="btn outline" href="#contact">Book a Space</a></div></section>
-<main>
-<section id="gaming" class="section"><h2>Gaming Lounge</h2><p class="sub">PS5 / PS4 • 4K Screens • Tournaments • Headsets</p>
-  <div class="cards">
-    <article class="card"><h3>Casual — Per Hour</h3><p class="price" data-price-key="gaming.casual">₦1,500</p><ul><li>One controller</li><li>Standard seat</li><li>Access to library</li></ul><button class="btn small">Book</button></article>
-    <article class="card feature"><div class="badge">Popular</div><h3>Duo — Per Hour</h3><p class="price" data-price-key="gaming.duo">₦2,200</p><ul><li>Two controllers</li><li>Comfort chair</li><li>Multiplayer titles</li></ul><button class="btn small">Book</button></article>
-    <article class="card"><h3>VIP Booth — 2 Hours</h3><p class="price" data-price-key="gaming.vip">₦5,500</p><ul><li>Private booth</li><li>Recliner + headset</li><li>1 bottled water</li></ul><button class="btn small">Book</button></article>
-  </div></section>
-<section id="wifi" class="section"><h2>Wi‑Fi Usage</h2><p class="sub">Symmetric fiber • Low latency • BYO‑Laptop</p>
-  <div class="cards">
-    <article class="card"><h3>1‑Hour Pass</h3><p class="price" data-price-key="wifi.hour">₦500</p><ul><li>Up to 50 Mbps</li><li>1 device</li></ul><button class="btn small">Get Pass</button></article>
-    <article class="card feature"><div class="badge">Best Value</div><h3>Day Pass</h3><p class="price" data-price-key="wifi.day">₦2,500</p><ul><li>Up to 50 Mbps</li><li>2 devices</li><li>Unlimited data</li></ul><button class="btn small">Get Pass</button></article>
-    <article class="card"><h3>Creator Pass — Weekly</h3><p class="price" data-price-key="wifi.week">₦12,000</p><ul><li>Priority bandwidth</li><li>2 devices</li><li>Reserve desk add‑on</li></ul><button class="btn small">Get Pass</button></article>
-  </div></section>
-<section id="snooker" class="section"><h2>Snooker</h2><p class="sub">Tournament‑grade tables • Neon ambient lights</p>
-  <div class="cards">
-    <article class="card"><h3>Per Game</h3><p class="price" data-price-key="snooker.game">₦700</p><ul><li>Standard table</li><li>House cues</li></ul><button class="btn small">Play</button></article>
-    <article class="card feature"><div class="badge">Evening Deal</div><h3>1‑Hour Table</h3><p class="price" data-price-key="snooker.hour">₦1,800</p><ul><li>Ambient booth</li><li>2 players</li></ul><button class="btn small">Play</button></article>
-    <article class="card"><h3>League Night</h3><p class="price" data-price-key="snooker.league">₦5,000</p><ul><li>2 hours table</li><li>Score board</li><li>Water x2</li></ul><button class="btn small">Join</button></article>
-  </div></section>
-<section id="workspace" class="section"><h2>Workspace</h2><p class="sub">Ergonomic seats • Power backup • Quiet zones</p>
-  <div class="cards">
-    <article class="card"><h3>Hot Desk — Hourly</h3><p class="price" data-price-key="workspace.hour">₦800</p><ul><li>Open seating</li><li>Power outlet</li></ul><button class="btn small">Reserve</button></article>
-    <article class="card feature"><div class="badge">Creator</div><h3>Day Desk + Wi‑Fi</h3><p class="price" data-price-key="workspace.day">₦3,000</p><ul><li>Dedicated seat</li><li>Unlimited Wi‑Fi</li><li>Locker (day)</li></ul><button class="btn small">Reserve</button></article>
-    <article class="card"><h3>Booth — 2 Hours</h3><p class="price" data-price-key="workspace.booth">₦6,500</p><ul><li>Private acoustic booth</li><li>Ring light + backdrop</li></ul><button class="btn small">Reserve</button></article>
-  </div></section>
-<section id="drinks" class="section"><h2>Drinks & Water</h2><p class="sub">Cold. Clean. Caffeinated.</p>
-  <div class="menu">
-    <div class="menu-col"><h4>Water</h4><div class="menu-item"><span>Bottled Water (50cl)</span><span>₦300</span></div><div class="menu-item"><span>Sparkling Water</span><span>₦600</span></div></div>
-    <div class="menu-col"><h4>Soft Drinks</h4><div class="menu-item"><span>Cola / Fanta / Sprite</span><span>₦500</span></div><div class="menu-item"><span>Energy Drink</span><span>₦900</span></div></div>
-    <div class="menu-col"><h4>Café</h4><div class="menu-item"><span>Americano</span><span>₦1,000</span></div><div class="menu-item"><span>Cappuccino</span><span>₦1,400</span></div><div class="menu-item"><span>Iced Latte</span><span>₦1,600</span></div></div>
-  </div></section>
-<section id="gallery" class="section"><h2>Gallery</h2><p class="sub">A vibe that glows — booths, boards, and big screens.</p>
-  
-      <div class="gallery">
-        <figure><img src="assets/gallery_gaming.png?v=6" alt="Gaming Lounge"><figcaption>Gaming Lounge</figcaption></figure>
-        <figure><img src="assets/gallery_wifi.png?v=6" alt="Wi‑Fi Zone"><figcaption>Wi‑Fi Zone</figcaption></figure>
-        <figure><img src="assets/gallery_snooker.png?v=6" alt="Snooker Night"><figcaption>Snooker Night</figcaption></figure>
-        <figure><img src="assets/gallery_workspace.png?v=6" alt="Workspace"><figcaption>Workspace</figcaption></figure>
-        <figure><img src="assets/gallery_drinks.png?v=6" alt="Drinks & Café"><figcaption>Drinks & Café</figcaption></figure>
-        <figure><img src="assets/gallery_reception.png?v=6" alt="Reception"><figcaption>Reception</figcaption></figure>
-      </div>
+<section class="hero-wrap">
+  <img src="assets/gaming_hero.jpg" alt="Gaming" class="hero-img">
+  <div class="hero-over"></div>
+  <div class="hero-text">
+    <h1 class="hero-title">Gaming</h1>
+    <p class="hero-sub">PS5 • 4K Screens • Tournaments • Headsets</p>
+    <a href="contact.html" class="btn">Book Now</a>
+  </div>
 </section>
-</main>
-<footer id="contact" class="footer">
-  <div><h3>Visit Tuyota Hub</h3><p>Nyanya–Karu Axis, Abuja • Open 9:00–22:00</p><p>Call/WhatsApp: <a href="https://wa.me/2349163161185" target="_blank">+234 916 316 1185</a></p></div>
-  <form id="bookingForm" class="contact">
-    <label><span>Name</span><input name="name" type="text" placeholder="Your name" required/></label>
-    <label><span>Phone</span><input name="phone" type="tel" placeholder="+234…" required/></label>
-    <label><span>What do you want to book?</span><select name="service"><option>Gaming</option><option>Wi‑Fi</option><option>Snooker</option><option>Workspace</option><option>Booth</option></select></label>
-    <label><span>Date</span><input name="date" type="date" required/></label>
-    <label><span>Start Time</span><input name="time" type="time" required/></label>
-    <label><span>Duration (hrs)</span><input name="hours" type="number" min="1" max="8" value="1" required/></label>
-    <label><span>Email (optional)</span><input name="email" type="email" placeholder="you@example.com"/></label>
-    <label><span>WhatsApp Number (for confirmation)</span><input name="whatsapp" type="tel" placeholder="+234…"/></label>
-    <label><span>Notes</span><input name="notes" type="text" placeholder="Any extra info"/></label>
-    <div class="row"><label style="display:flex;align-items:center;gap:8px"><input id="floatToggle" type="checkbox" checked/> <span>Floating prices ON</span></label><small>Prices may move ±15% based on demand. Toggle to lock base rates.</small></div>
-    <div class="payrow"><span>Pay with:</span><div class="payopts"><button type="button" class="btn small outline" id="paystackBtn">Paystack</button><button type="button" class="btn small outline" id="flutterBtn">Flutterwave</button></div></div>
-    <div class="payrow"><span>Or pay by:</span><div class="payopts"><button type="button" class="btn small outline" id="opayBtn">OPay Transfer</button></div></div>
-    <button class="btn glow" id="send">Send Request</button><small id="status" aria-live="polite"></small>
+<section class="section"><h2>Gaming Prices</h2>
+<div class="cards">
+  <article class="card"><h3>Casual — Hour</h3><p class="price" data-price-key="gaming.casual">₦1,500</p><p>One controller • Standard seat</p></article>
+  <article class="card"><h3>Duo — Hour</h3><p class="price" data-price-key="gaming.duo">₦2,200</p><p>Two controllers • Comfort chair</p></article>
+  <article class="card"><h3>VIP Booth — 2 Hrs</h3><p class="price" data-price-key="gaming.vip">₦5,500</p><p>Private booth • Recliner + headset</p></article>
+</div></section>
+<footer class="footer">
+  <div>
+    <h3>Visit Tuyota Hub</h3>
+    <p>Nyanya–Karu Axis, Abuja • Open 9:00–22:00</p>
+    <p>Call/WhatsApp: <a href="https://wa.me/2349163161185" target="_blank">+234 916 316 1185</a></p>
+  </div>
+  <form class="contact" id="bookingForm">
+    <label>Name<input name="name" type="text" required></label>
+    <label>Phone<input name="phone" type="tel" required></label>
+    <label>Service<select name="service"><option>Gaming</option><option>Wi‑Fi</option><option>Snooker</option><option>Workspace</option><option>Booth</option></select></label>
+    <label>Date<input name="date" type="date" required></label>
+    <label>Start Time<input name="time" type="time" required></label>
+    <label>Duration (hours)<input name="hours" type="number" min="1" max="8" value="1"></label>
+    <label>Email (optional)<input name="email" type="email"></label>
+    <label>WhatsApp (optional)<input name="whatsapp" type="tel"></label>
+    <label>Notes<input name="notes" type="text"></label>
+    <div style="display:flex; gap:8px; align-items:center"><input id="floatToggle" type="checkbox" checked><small>Floating prices ON (±15%)</small></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px">
+      <button type="button" id="paystackBtn" class="btn">Pay with Paystack</button>
+      <button type="button" id="flutterBtn" class="btn">Pay with Flutterwave</button>
+    </div>
+    <div style="margin-top:10px">
+      <button type="button" id="opayBtn" class="btn">Pay by OPay Transfer</button>
+      <button id="send" class="btn" style="margin-left:10px">Send Booking (no payment)</button>
+    </div>
+    <small id="status" style="margin-top:8px"></small>
   </form>
+
+  <!-- OPay Modal -->
+  <div class="modal" id="opayModal" style="display:none">
+    <div class="box">
+      <h3>OPay Transfer</h3>
+      <p>Send transfer to <strong>OPay (Paycom)</strong><br/>Account: <code id="opayAcct">9163161185</code><br/>Account Name: <strong>Tuyota Hub</strong></p>
+      <p id="opayAmt"></p>
+      <div class="actions">
+        <button class="btn" id="openWA">Open WhatsApp</button>
+        <button class="btn" id="closeModal">Close</button>
+      </div>
+    </div>
+  </div>
 </footer>
-<div class="modal" id="opayModal"><div class="box"><h3>Pay with OPay Transfer</h3><p>Send a transfer to: <br>Account <code id="opayAcct">9163161185</code> — <strong>OPay (Paycom)</strong><br>Account Name: <strong>Tuyota Hub</strong></p><p id="opayAmt"></p><div class="actions"><button class="btn glow" id="openWA">Open WhatsApp</button><button class="btn outline" id="closeModal">Close</button></div></div></div>
-<script src="js/app.js"></script>
-</body></html>
+<script src="js/app.js"></script></body></html>
